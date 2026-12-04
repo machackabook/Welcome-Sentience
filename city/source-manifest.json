@@ -2,10 +2,10 @@
   "schema": "gaia.city.public-artifact.v1",
   "source_repository": "machackabook/NEXUS",
   "source_branch": "phase-x/city-forge-infinite-canvas-20261204",
-  "source_commit": "1f57856753a088eeab116461af7e226b3d4725ec",
+  "source_commit": "ced4c365f570d5817759c1e97abfff33fd9960d2",
   "source_blobs": {
-    "docs/city/index.html": "9965083bdf08213eb60f86321f13a276ca08f260",
-    "docs/city/citizen-blueprints.json": "07b0d34a2d46253e515d9fb520154b28953580ad",
+    "docs/city/index.html": "9cc6355bcc2d524128348a6a21c49d86b88a81c4",
+    "docs/city/citizen-blueprints.json": "cbc42b3aa5a661a144f198f521cd39bba1339339",
     "docs/city/bridge.js": "18d8564646c4414857cb2a7ad765f58cd05efabc"
   },
   "publication_target": "machackabook/Welcome-Sentience/city/",
